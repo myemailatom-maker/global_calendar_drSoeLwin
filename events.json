@@ -1,0 +1,81 @@
+{
+  "calendar": "Sayargyi_Dr Soe Lwin's Global Calendar (2027)",
+  "visibility": "All",
+  "timezone": "Asia/Yangon",
+  "generated_at": "2026-12-19T09:52:03.683269+00:00",
+  "count": 6,
+  "events": [
+    {
+      "uid": "act-1@global-calendar-2027",
+      "scope": "daily",
+      "visibility": "All",
+      "summary": "Morning Planning & Daily Priorities",
+      "description": "နေ့စဉ် မနက်ပိုင်း အစီအစဉ်စစ်ဆေးခြင်း၊ ဦးစားပေးလုပ်ဆောင်ရမည့် အချက် (၃) ချက် သတ်မှတ်ခြင်း (Daily planning & top priorities).",
+      "start_local": "2027-01-01T08:00:00",
+      "end_local": "2027-01-01T08:30:00",
+      "timezone": "Asia/Yangon",
+      "rrule": "FREQ=DAILY;UNTIL=20271231T172959Z",
+      "updated_at": "2026-12-19 08:57:12"
+    },
+    {
+      "uid": "act-6@global-calendar-2027",
+      "scope": "monthly",
+      "visibility": "All",
+      "summary": "Monthly Global Planning & Goal Setting",
+      "description": "လစဉ် ၁ ရက်နေ့တိုင်း ပြုလုပ်မည့် တစ်လတာ ရည်မှန်းချက်များ၊ အဓိက လှုပ်ရှားမှုများနှင့် အချိန်ဇယား ရေးဆွဲခြင်း (Monthly global planning & goal setting).",
+      "start_local": "2027-01-01T09:00:00",
+      "end_local": "2027-01-01T10:30:00",
+      "timezone": "Asia/Yangon",
+      "rrule": "FREQ=MONTHLY;UNTIL=20271231T172959Z",
+      "updated_at": "2026-12-19 04:50:33"
+    },
+    {
+      "uid": "act-5@global-calendar-2027",
+      "scope": "weekly",
+      "visibility": "All",
+      "summary": "Weekly Kickoff & Activity Sync",
+      "description": "အပတ်စဉ် တနင်္လာနေ့တိုင်း ပြုလုပ်မည့် ရက်သတ္တပတ်အစ လုပ်ငန်းဆွေးနွေးပွဲနှင့် အစီအစဉ်ညှိနှိုင်းခြင်း (Weekly kickoff & activity sync).",
+      "start_local": "2027-01-04T10:00:00",
+      "end_local": "2027-01-04T11:00:00",
+      "timezone": "Asia/Yangon",
+      "rrule": "FREQ=WEEKLY;UNTIL=20271231T172959Z",
+      "updated_at": "2026-12-19 04:50:33"
+    },
+    {
+      "uid": "act-8@global-calendar-2027",
+      "scope": "quarterly",
+      "visibility": "All",
+      "summary": "Quarterly Review & Strategy Check",
+      "description": "သုံးလပတ်တစ်ကြိမ် (ဇန်နဝါရီ၊ ဧပြီ၊ ဇူလိုင်၊ အောက်တိုဘာ) ပြုလုပ်မည့် မဟာဗျူဟာနှင့် တိုးတက်မှု ပြန်လည်သုံးသပ်ခြင်း (Quarterly review & strategy check).",
+      "start_local": "2027-01-15T14:00:00",
+      "end_local": "2027-01-15T16:00:00",
+      "timezone": "Asia/Yangon",
+      "rrule": "FREQ=MONTHLY;INTERVAL=3;UNTIL=20271231T172959Z",
+      "updated_at": "2026-12-19 04:50:33"
+    },
+    {
+      "uid": "act-7@global-calendar-2027",
+      "scope": "monthly",
+      "visibility": "All",
+      "summary": "Monthly Review & Progress Report",
+      "description": "လစဉ် ၂၈ ရက်နေ့တိုင်း ပြုလုပ်မည့် တစ်လတာ လှုပ်ရှားမှု ပြန်လည်သုံးသပ်ချက်နှင့် တိုးတက်မှု အစီရင်ခံစာ (Monthly review & progress report).",
+      "start_local": "2027-01-28T15:00:00",
+      "end_local": "2027-01-28T16:30:00",
+      "timezone": "Asia/Yangon",
+      "rrule": "FREQ=MONTHLY;UNTIL=20271231T172959Z",
+      "updated_at": "2026-12-19 04:50:33"
+    },
+    {
+      "uid": "act-9@global-calendar-2027",
+      "scope": "yearly",
+      "visibility": "All",
+      "summary": "2027 Year-End Review & 2028 Planning",
+      "description": "၂၀၂၇ ခုနှစ် တစ်နှစ်တာ လှုပ်ရှားမှုများကို ခြုံငုံသုံးသပ်ခြင်းနှင့် ၂၀၂၈ ခုနှစ်အတွက် ပြင်ဆင်ခြင်း (2027 year-end wrap-up & 2028 planning).",
+      "start_local": "2027-12-27T09:00:00",
+      "end_local": "2027-12-27T12:00:00",
+      "timezone": "Asia/Yangon",
+      "rrule": "",
+      "updated_at": "2026-12-19 04:50:33"
+    }
+  ]
+}
